@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darknet vs. Greynet: Comparing Network Telescopes | Calvin University Senior Project</title>
+  <meta name="description" content="A Calvin University computer science senior project, with CAIDA at UC San Diego, comparing a large darknet telescope with a small greynet to see whether both catch the same scanners and attacks.">
+  <meta property="og:title" content="Darknet vs. Greynet: Comparing Network Telescopes">
+  <meta property="og:description" content="Can a small network telescope see what a big one sees? A Calvin University senior project with CAIDA at UC San Diego.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="6" height="6"/><rect x="9" y="2" width="6" height="6"/><rect x="16" y="2" width="6" height="6"/><rect x="2" y="9" width="6" height="6"/><rect class="lit" x="9" y="9" width="6" height="6"/><rect x="16" y="9" width="6" height="6"/><rect x="2" y="16" width="6" height="6"/><rect x="9" y="16" width="6" height="6"/><rect x="16" y="16" width="6" height="6"/></svg>
+        <span>Darknet vs. Greynet</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#vision">Vision</a>
+        <a href="#team">Team</a>
+        <a href="#code">Code</a>
+        <a href="#report">Report</a>
+        <a href="#materials">Materials</a>
+        <a class="nav-external" href="https://calvin.edu/academics/school-stem/computer-science" target="_blank" rel="noopener">Calvin Computer Science<span aria-hidden="true"> ↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Computer Science Senior Project · Calvin University</p>
+          <h1>Can a small network telescope see what a big one sees?</h1>
+          <p class="hero-lede">We compare traffic captured by UC San Diego's large darknet telescope with CAIDA's new, much smaller greynet to find out whether both catch the same scanners and attacks.</p>
+          <p class="hero-actions">
+            <a class="button" href="#vision">Read the vision</a>
+            <a class="button button-ghost" href="https://github.com/will-elsen/telescope-analysis" target="_blank" rel="noopener">View the code<span aria-hidden="true"> ↗</span></a>
+          </p>
+        </div>
+
+        <figure class="scopes">
+          <div class="scope">
+            <div class="grid" data-grid="darknet" aria-hidden="true"></div>
+            <figcaption><strong>Darknet</strong> One large block of addresses, all unused, all recorded.</figcaption>
+          </div>
+          <div class="scope">
+            <div class="grid" data-grid="greynet" aria-hidden="true"></div>
+            <figcaption><strong>Greynet</strong> A few unused addresses inside a network that is in use.</figcaption>
+          </div>
+          <p class="legend" aria-hidden="true"><span class="key key-lit"></span>recorded by the telescope <span class="key key-used"></span>in use</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== VISION ===================== -->
+    <section class="section" id="vision">
+      <div class="wrap">
+        <p class="kicker">01</p>
+        <h2>Vision</h2>
+        <div class="prose">
+          <p class="statement">If a small telescope catches the same scanners and attacks as a big one, researchers can keep watching the internet with far less address space.</p>
+
+          <p>Every computer on the internet has an address, a bit like a street address. Some blocks of addresses aren't in use, so no real user should ever send anything to them. A network telescope is a setup that quietly records whatever does show up at those addresses. Almost all of it is unwanted: automated scanners hunting for weak machines, side effects of attacks aimed at other people, and plain mistakes. Researchers use that record to spot new malware outbreaks and attacks early.</p>
+
+          <p>UCSD runs a large telescope, called a darknet, that covers millions of unused addresses. The trouble is that unused addresses are running out, which makes a telescope that big harder to keep. CAIDA, the UCSD research group we work with, has started a smaller version called a greynet. Instead of a big block of empty addresses, it records traffic sent to a few addresses inside a network that is in use, where nobody should be sending anything, such as the address a network uses to reach all of its machines at once.</p>
+
+          <p>Our project compares the data from the two to see whether the small one catches the same scanners and attacks as the big one. If it does, researchers can keep watching the internet with far less address space. If it doesn't, we want to say what each one is good for.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="section section-alt" id="team">
+      <div class="wrap">
+        <p class="kicker">02</p>
+        <h2>Team</h2>
+        <!--
+          TEAM PLACEHOLDERS
+          - Replace each bio with one or two sentences.
+          - To add a photo, save it as assets/img/team/<name>.jpg (square, about 400x400) and replace the
+            <div class="avatar">..</div> line with:
+            <img class="avatar" src="assets/img/team/<name>.jpg" alt="Portrait of <Full Name>">
+        -->
+        <ul class="team">
+          <li class="member">
+            <div class="avatar" aria-hidden="true">GO</div>
+            <h3>Genevieve Osei-Owusu</h3>
+            <p class="placeholder">Bio coming soon. One or two sentences on major, role on the project and interests.</p>
+          </li>
+          <li class="member">
+            <div class="avatar" aria-hidden="true">WE</div>
+            <h3>Will Elsen</h3>
+            <p class="placeholder">Bio coming soon. One or two sentences on major, role on the project and interests.</p>
+          </li>
+          <li class="member">
+            <div class="avatar" aria-hidden="true">JE</div>
+            <h3>Josh Eilu</h3>
+            <p class="placeholder">Bio coming soon. One or two sentences on major, role on the project and interests.</p>
+          </li>
+          <li class="member">
+            <div class="avatar" aria-hidden="true">KM</div>
+            <h3>Kwesi Mireku</h3>
+            <p class="placeholder">Bio coming soon. One or two sentences on major, role on the project and interests.</p>
+          </li>
+        </ul>
+
+        <h3 class="sub advisors-heading">Advisors</h3>
+        <ul class="advisors">
+          <li><strong>Professor Rocky Chang</strong><span>Faculty advisor, Calvin University</span></li>
+          <li><strong>Ricky Mok</strong><span>Advisor, CAIDA at UC San Diego</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== CODE ===================== -->
+    <section class="section" id="code">
+      <div class="wrap">
+        <p class="kicker">03</p>
+        <h2>Code</h2>
+        <div class="split">
+          <div class="prose">
+            <p>Our code base is public on GitHub. Most of our code lives and runs on Expanse, the supercomputer at UC San Diego, where we do all of our data processing.</p>
+            <p>The repository linked here is the public home for that code.</p>
+          </div>
+          <a class="repo" href="https://github.com/will-elsen/telescope-analysis" target="_blank" rel="noopener">
+            <span class="repo-label">GitHub repository</span>
+            <span class="repo-name">will-elsen/<wbr>telescope-analysis</span>
+            <span class="repo-go">Open repository<span aria-hidden="true"> ↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REPORT ===================== -->
+    <!--
+      HOW TO POST A DOCUMENT (report, slides, papers)
+      1. Put the file in assets/docs/ (for example assets/docs/project-proposal.pdf).
+      2. Find its entry below and replace the whole <li class="doc is-pending"> ... </li> with:
+
+         <li class="doc">
+           <a href="assets/docs/project-proposal.pdf">
+             <span class="doc-title">Project proposal</span>
+             <span class="doc-meta">PDF · updated Month YYYY</span>
+           </a>
+         </li>
+
+      For something hosted elsewhere (a published paper, Google Slides), use the full URL as the href
+      and add target="_blank" rel="noopener" to the <a>.
+    -->
+    <section class="section section-alt" id="report">
+      <div class="wrap">
+        <p class="kicker">04</p>
+        <h2>Report</h2>
+        <p class="section-intro">The current version of our project proposal, including updates made since the original.</p>
+        <ul class="docs">
+          <li class="doc is-pending">
+            <span class="doc-title">Project proposal</span>
+            <span class="doc-meta">Not yet posted</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== MATERIALS ===================== -->
+    <section class="section" id="materials">
+      <div class="wrap">
+        <p class="kicker">05</p>
+        <h2>Materials</h2>
+
+        <h3 class="sub">Presentations</h3>
+        <ul class="docs">
+          <li class="doc is-pending">
+            <span class="doc-title">Status report presentation</span>
+            <span class="doc-meta">Not yet posted</span>
+          </li>
+        </ul>
+
+        <h3 class="sub">Research papers and other resources</h3>
+        <ul class="docs">
+          <!-- Copy this entry once per paper or resource. -->
+          <li class="doc is-pending">
+            <span class="doc-title">Research papers</span>
+            <span class="doc-meta">Not yet posted</span>
+          </li>
+          <li class="doc is-pending">
+            <span class="doc-title">Other useful materials</span>
+            <span class="doc-meta">Not yet posted</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-title">Darknet vs. Greynet</p>
+        <p>A senior project in the Department of Computer Science at Calvin University, in collaboration with CAIDA at UC San Diego.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://calvin.edu/academics/school-stem/computer-science" target="_blank" rel="noopener">Calvin University Department of Computer Science<span aria-hidden="true"> ↗</span></a></li>
+        <li><a href="https://github.com/will-elsen/telescope-analysis" target="_blank" rel="noopener">Code on GitHub<span aria-hidden="true"> ↗</span></a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Draws the two address-space grids in the hero. Decorative only.
+    (function () {
+      var COLS = 16, ROWS = 8;
+      var greyLit = { 21: 1, 47: 1, 74: 1, 100: 1, 127: 1 };
+      document.querySelectorAll('[data-grid]').forEach(function (grid) {
+        var dark = grid.getAttribute('data-grid') === 'darknet';
+        for (var i = 0; i < COLS * ROWS; i++) {
+          var cell = document.createElement('span');
+          if (dark || greyLit[i]) cell.className = 'lit';
+          grid.appendChild(cell);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
